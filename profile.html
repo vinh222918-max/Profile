@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="vi" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Từ Công Vinh | Front-End Portfolio</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.7.0/vanilla-tilt.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <style>
+        body { 
+            background-color: #020617; 
+            color: #e2e8f0; 
+            font-family: 'Be Vietnam Pro', sans-serif; /* Sửa font chính */
+            overflow-x: hidden; 
+            line-height: 1.6;
+        }
+        
+        #particles-canvas { position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: -1; opacity: 0.5; }
+
+        .glass { background: rgba(255, 255, 255, 0.02); backdrop-filter: blur(20px); border: 1px solid rgba(255, 255, 255, 0.08); }
+        
+        h1, h2, h3, h4 { letter-spacing: -0.02em; }
+
+        /* Thanh phần trăm kỹ năng */
+        .progress-bar {
+            height: 10px; background: rgba(255, 255, 255, 0.1); border-radius: 20px; overflow: hidden; margin-top: 8px;
+        }
+        .progress-fill {
+            height: 100%; background: linear-gradient(90deg, #3b82f6, #60a5fa);
+            width: 0; transition: width 2s cubic-bezier(0.2, 1, 0.3, 1);
+        }
+
+        .nav-link.active { color: #3b82f6; font-weight: 800; }
+    </style>
+</head>
+<body>
+    <canvas id="particles-canvas"></canvas>
+
+    <nav class="fixed w-full z-50 glass py-5">
+        <div class="container mx-auto px-6 flex justify-between items-center">
+            <div class="text-2xl font-black text-white tracking-tighter uppercase">Vinh<span class="text-blue-500 italic">.Dev</span></div>
+            <div class="hidden md:flex space-x-10 font-bold text-sm uppercase tracking-widest">
+                <a href="#about" class="nav-link transition hover:text-blue-400">Giới thiệu</a>
+                <a href="#skills" class="nav-link transition hover:text-blue-400">Kỹ năng</a>
+                <a href="#projects" class="nav-link transition hover:text-blue-400">Dự án</a>
+                <a href="#contact" class="px-6 py-2 border-2 border-blue-500 rounded-full text-blue-400 hover:bg-blue-500 hover:text-white transition-all">Liên hệ</a>
+            </div>
+        </div>
+    </nav>
+
+    <section id="about" class="min-h-screen flex items-center pt-24">
+        <div class="container mx-auto px-6 grid md:grid-cols-2 gap-16 items-center">
+            <div class="reveal-up">
+                <span class="bg-blue-600/20 text-blue-400 px-5 py-2 rounded-full text-sm font-bold uppercase tracking-widest border border-blue-500/30">Ứng tuyển Intern Front-End</span>
+                <h1 class="text-6xl md:text-8xl font-extrabold text-white mt-8 mb-6 leading-tight">TỪ CÔNG <span class="text-blue-600">VINH</span></h1>
+                <p class="text-gray-400 text-xl max-w-xl mb-12 leading-relaxed">
+                    Sinh viên năm cuối ngành Công nghệ thông tin tại Đại học Nam Cần Thơ. Chuyên tâm kiến tạo các ứng dụng Web hiện đại, tối ưu trải nghiệm và hiệu suất.
+                </p>
+                <div class="flex flex-wrap gap-6">
+                    <a href="#projects" class="bg-blue-600 px-10 py-4 rounded-2xl font-bold text-white shadow-xl shadow-blue-900/40 hover:-translate-y-1 transition">Xem dự án</a>
+                    <a href="#contact" class="glass px-10 py-4 rounded-2xl font-bold text-white border-white/10 hover:bg-white/5 transition">Email liên hệ</a>
+                </div>
+            </div>
+            <div class="flex justify-center reveal-up">
+                <div class="relative p-6 glass rounded-[3.5rem] border-white/20 shadow-2xl">
+                    <img src="qr.png" alt="Mã QR Liên Hệ" class="w-72 h-72 md:w-96 md:h-96 rounded-[2.5rem] shadow-inner">
+                    <div class="absolute -bottom-4 left-1/2 -translate-x-1/2 bg-blue-600 text-white px-6 py-2 rounded-full font-bold text-sm shadow-xl">QUÉT MÃ QR</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="py-32 bg-white/[0.01]">
+        <div class="container mx-auto px-6">
+            <h3 class="text-4xl font-black text-white mb-20 flex items-center uppercase">
+                <span class="w-16 h-1 bg-blue-600 mr-6"></span> Kỹ năng chuyên môn
+            </h3>
+            <div class="grid md:grid-cols-2 gap-16">
+                <div class="glass p-12 rounded-[3rem] hover:border-blue-500/50 transition">
+                    <h4 class="text-2xl font-bold text-blue-500 mb-10 flex items-center uppercase tracking-wider">
+                        <i class="fa-solid fa-code mr-4"></i> Front-End Stack
+                    </h4>
+                    <div class="space-y-10">
+                        <div>
+                            <div class="flex justify-between text-lg font-bold mb-3"><span>React / Next.js</span><span>90%</span></div>
+                            <div class="progress-bar"><div class="progress-fill" data-percent="90%"></div></div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between text-lg font-bold mb-3"><span>Tailwind CSS / UI Design</span><span>95%</span></div>
+                            <div class="progress-bar"><div class="progress-fill" data-percent="95%"></div></div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between text-lg font-bold mb-3"><span>TypeScript</span><span>80%</span></div>
+                            <div class="progress-bar"><div class="progress-fill" data-percent="80%"></div></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="glass p-12 rounded-[3rem] hover:border-purple-500/50 transition">
+                    <h4 class="text-2xl font-bold text-purple-500 mb-10 flex items-center uppercase tracking-wider">
+                        <i class="fa-solid fa-database mr-4"></i> Back-End & Tools
+                    </h4>
+                    <div class="space-y-10">
+                        <div>
+                            <div class="flex justify-between text-lg font-bold mb-3"><span>ASP.NET / Node.js</span><span>75%</span></div>
+                            <div class="progress-bar"><div class="progress-fill" data-percent="75%"></div></div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between text-lg font-bold mb-3"><span>SQL / PostgreSQL</span><span>85%</span></div>
+                            <div class="progress-bar"><div class="progress-fill" data-percent="85%"></div></div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between text-lg font-bold mb-3"><span>Git / GitHub</span><span>90%</span></div>
+                            <div class="progress-bar"><div class="progress-fill" data-percent="90%"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="py-32">
+        <div class="container mx-auto px-6">
+            <h3 class="text-4xl font-black text-white mb-20 text-center uppercase tracking-tighter">Dự án thực tế</h3>
+            <div class="grid md:grid-cols-2 gap-10">
+                <div class="glass p-12 rounded-[4rem] group hover:bg-white/[0.03] transition-all">
+                    <div class="text-blue-500 font-mono text-sm mb-6 tracking-widest">2025-2026</div>
+                    <h4 class="text-3xl font-bold text-white mb-6 italic">Web TMĐT Hẻm Fastfood 3D</h4>
+                    <p class="text-gray-400 text-lg mb-8">Ứng dụng Next.js kết hợp React Three Fiber để hiển thị sản phẩm 3D. Tối ưu trải nghiệm mua sắm và thanh toán.</p>
+                    <a href="https://hemfastfood.id.vn/" target="_blank" class="inline-flex items-center text-blue-400 font-bold hover:gap-4 transition-all">XEM DEMO <i class="fa-solid fa-arrow-right ml-2"></i></a>
+                </div>
+                <div class="glass p-12 rounded-[4rem] group hover:bg-white/[0.03] transition-all">
+                    <div class="text-purple-500 font-mono text-sm mb-6 tracking-widest">2024-2025</div>
+                    <h4 class="text-3xl font-bold text-white mb-6 italic">Quản Lý Điểm Rèn Luyện</h4>
+                    <p class="text-gray-400 text-lg mb-8">Hệ thống xử lý dữ liệu ASP.NET MVC 5, quản lý hàng nghìn bản ghi sinh viên và xuất báo cáo tự động.</p>
+                    <span class="text-purple-500 font-bold">INTERNAL PROJECT</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-32">
+        <div class="container mx-auto px-6 max-w-5xl">
+            <div class="glass rounded-[4rem] p-16 md:p-24 text-center border-blue-500/20 shadow-blue-500/5 shadow-2xl">
+                <h3 class="text-5xl font-black text-white mb-10 leading-tight">Bạn cần một lập trình viên <br>năng nổ và trách nhiệm?</h3>
+                <div class="flex flex-col md:flex-row justify-center gap-10 mb-16 text-xl font-medium">
+                    <span class="flex items-center"><i class="fa-solid fa-envelope text-blue-500 mr-3"></i> vinhtu201@gmail.com</span>
+                    <span class="flex items-center"><i class="fa-solid fa-phone text-blue-500 mr-3"></i> 0344 634 286</span>
+                </div>
+                <a href="https://forms.gle/L2Byx5npSNf2naTF9" target="_blank" class="inline-block bg-white text-black px-16 py-6 rounded-[2rem] font-black text-2xl uppercase hover:bg-blue-600 hover:text-white transition-all shadow-xl">
+                    Gửi Lời Mời Phỏng Vấn
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-12 text-center text-xs font-mono text-gray-700 tracking-[0.5em] uppercase">
+        Built with Passion by Tu Cong Vinh &copy; 2026
+    </footer>
+
+    <script>
+        // Nền động Particle
+        const canvas = document.getElementById('particles-canvas');
+        const ctx = canvas.getContext('2d');
+        let particles = [];
+        function resize() { canvas.width = window.innerWidth; canvas.height = window.innerHeight; }
+        window.addEventListener('resize', resize);
+        resize();
+
+        class Particle {
+            constructor() {
+                this.x = Math.random() * canvas.width;
+                this.y = Math.random() * canvas.height;
+                this.size = Math.random() * 2.5 + 0.5;
+                this.speedX = Math.random() * 0.3 - 0.15;
+                this.speedY = Math.random() * 0.3 - 0.15;
+            }
+            update() {
+                this.x += this.speedX; this.y += this.speedY;
+                if (this.x > canvas.width) this.x = 0; if (this.y > canvas.height) this.y = 0;
+            }
+            draw() {
+                ctx.fillStyle = 'rgba(59, 130, 246, 0.4)';
+                ctx.beginPath(); ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2); ctx.fill();
+            }
+        }
+        for (let i = 0; i < 70; i++) particles.push(new Particle());
+        function animate() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            particles.forEach(p => { p.update(); p.draw(); });
+            requestAnimationFrame(animate);
+        }
+        animate();
+
+        // Reveal hiệu ứng & Thanh Skill
+        const sr = ScrollReveal({ distance: '60px', duration: 1200, reset: true });
+        sr.reveal('.reveal-up', { origin: 'bottom' });
+        sr.reveal('.progress-bar', {
+            origin: 'left',
+            afterReveal: function (el) {
+                const fill = el.querySelector('.progress-fill');
+                fill.style.width = fill.getAttribute('data-percent');
+            }
+        });
+
+        // 3D Tilt
+        VanillaTilt.init(document.querySelectorAll(".glass, img"), { max: 4, speed: 400 });
+
+        // Scroll Spy
+        const links = document.querySelectorAll('.nav-link');
+        const sections = document.querySelectorAll('section');
+        window.onscroll = () => {
+            let current = "";
+            sections.forEach(s => { if(pageYOffset >= (s.offsetTop - 300)) current = s.getAttribute('id'); });
+            links.forEach(l => {
+                l.classList.remove('active');
+                if(l.getAttribute('href').includes(current)) l.classList.add('active');
+            });
+        };
+    </script>
+</body>
+</html>
